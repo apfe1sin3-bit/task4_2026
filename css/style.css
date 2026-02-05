@@ -1,0 +1,104 @@
+html{
+    background: black;
+    margin: 0;
+    padding: 0;
+}
+.nav-item{
+    color: lavenderblush;
+    font-size: calc(1vw + 1.1rem);
+    box-sizing: border-box;
+    padding: 10px;
+    cursor: pointer;
+    font-family: nav;
+}
+.logo{
+    background: url(../img/2k1.webp);
+    width: 300px;
+    height: auto;
+    flex-grow: 0;
+    background-size: cover;
+    aspect-ratio: 2/1;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+}
+.nav-item:hover{
+    text-shadow: 5px 5px 10px plum, 1px 1px 1px gold;
+}
+.nav{
+    flex-grow: 1;
+    display: flex;
+    justify-content: right;
+    color: azure;
+    align-items: center;
+}
+.bg-line{
+    background: url(../img/3k1.jpg) no-repeat;
+    aspect-ratio: 3/1;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+.head{
+    align-self: center;
+    font-size: calc(1vw + 3.5rem);
+    color: rgb(247, 244, 69);
+    font-family: bgline;
+    letter-spacing: calc(1vw + 10px);
+    text-shadow: 2px 2px 1px black;
+}
+@font-face {
+    font-family: bgline;
+    src: url(../font/DwarvenStonecraftCyr.otf);
+}
+@font-face {
+    font-family: nav;
+    src: url(..//font/Genzsch\ Antiqua.ttf);
+}
+.line{
+    display: flex;
+    width: 80%;
+    margin: 40px auto;
+}
+.img1, .img2 {
+    width: 50%;
+    object-fit: scale-down;
+}
+.text1, .text2 {
+    width: 50%;
+    font-size: calc(1vw + 0.6rem);
+    color: white;
+}
+.img1 img, .img2 img{
+    width: 100%;
+    height: auto;
+}
+.text1 {
+    margin-right: 20px;
+}
+.text2{
+    margin-left: 20px;
+}
+.footer{
+    color: aliceblue;
+    display: flex;
+    width: 100%;
+    background-color: rgba(26, 25, 25, 0.747);
+}
+.footer-nav{
+    display: flex;
+    justify-content: space-around;
+    flex-grow: 1;
+    flex-wrap: wrap;
+}
+.footer-nav-item{
+    font-size: calc(0.2em + 1vw);
+}
+.icons{
+    display: flex;
+    width: 30vw;
+    justify-content: space-around;
+    align-items: center;
+}
